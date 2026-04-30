@@ -1,0 +1,29 @@
+{
+  "name": "llmblitz-mcp",
+  "version": "1.5.3",
+  "description": "Token-level prompt analysis and hardening inside Claude Code — analyze, refine, and design system prompts without leaving your editor.",
+  "mcpServers": {
+    "llmblitz": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/index.js"],
+      "env": {
+        "LLMBLITZ_API_KEY": "${user_config.api_key}",
+        "LLMBLITZ_ANTHROPIC_KEY": "${user_config.anthropic_key}"
+      }
+    }
+  },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "LLMBlitz API Key",
+      "description": "Get your free key at llmblitz.io/mcp-connect",
+      "sensitive": true
+    },
+    "anthropic_key": {
+      "type": "string",
+      "title": "Anthropic API Key",
+      "description": "Used for compliance auditing and prompt hardening (sk-ant-...). Runs on your key.",
+      "sensitive": true
+    }
+  }
+}
