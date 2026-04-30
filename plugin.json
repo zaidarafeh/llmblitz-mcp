@@ -1,6 +1,6 @@
 {
   "name": "llmblitz-mcp",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "description": "Token-level prompt analysis and hardening inside Claude Code — analyze, refine, and design system prompts without leaving your editor.",
   "mcpServers": {
     "llmblitz": {
